@@ -544,8 +544,10 @@ This schedule is subject, and likely, to change as we progress through the semes
             <td>  </td>
         </tr>
         <tr>
-            <td> <strong>Lec 24</strong><br> Tuesday<br> Dec 1 </td>
-            <td> <b>Topics</b>: streaming and sketching: reservoir sampling, frequent items<br> <!-- goal: appreciate the notion of streaming data, lack of storage capacity, current best result keeping.  - Dora's CS565 slides --> </td>
+            <td> <strong>Lec 23</strong><br> Tuesday<br> Dec 1 </td>
+            <td> <b>Topics</b> Distinct count: Flajolet-Martin, HyperLogLog  <br> <!-- goal: appreciate the notion of streaming data, lack of storage capacity, current best result keeping.  - Dora's CS565 slides --> </td>
+            <b>Read: </b>
+            <a href="https://inria.hal.science/inria-00076244/file/RR-0313.pdf">Original Flajolet-Martin paper</a>  <a href="https://hal.science/file/index/docid/406166/filename/FlFuGaMe07.pdf">Original HyperLogLog paper</a> <a href="https://arpitbhayani.me/blogs/flajolet-martin/"> blog post on Flajolet-Martin</a>   <a href="http://blog.notdot.net/2012/09/Dam-Cool-Algorithms-Cardinality-Estimation"> blog post on HyperLogLog</a>  <a href="https://antirez.com/news/75"> blog post on HyperLogLog in Redis</a>  
             <td> Dora </td>
         </tr>
         <tr>
