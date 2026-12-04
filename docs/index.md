@@ -557,14 +557,17 @@ This schedule is subject, and likely, to change as we progress through the semes
             <td>  </td>
         </tr>
         <tr>
-            <td> <strong>Lec 25</strong><br> Thursday<br> Dec 3 </td>
-            <td> <b>Topics</b>: count-min-sketch<br> <!-- Dora's CS565 slides --> </td>
+            <td> <strong>Lec 24</strong><br> Thursday<br> Dec 3 </td>
+            <td> <b>Topics</b>: Frequent items, Misra-Gries algorithm  <br> <!-- Dora's CS565 slides --> </td>
+              <b>Read: </b>
+            <a href="https://people.csail.mit.edu/rrw/6.045-2019/encalgs-mg.pdf">Notes on Misra-Gries by Graham Cormode</a>
+            <a href="https://www.khoury.northeastern.edu/home/pandey/courses/cs7280/spring25/papers/mg.pdf"> Original paper by Misra and Gries </a>
             <td> Dora </td>
         </tr>
         <tr>
-            <td> <strong>Lec 26</strong><br> Tuesday<br> Dec 8 </td>
-            <td> <b>Topics</b>: mtx sketching: rnd, CUR, frequent directions<br> <!--  Dora's CS565 slides -->  </td>
-            <td> Dora </td>
+            <td> <strong>Lec 25</strong><br> Tuesday<br> Dec 8 </td>
+            <td> <b>Topics</b>: Reservoir Sampling <br>  </td>
+            <td> Tiago </td>
         </tr>
         <tr>
             <td> <strong>Lab 14</strong><br> Wednesday <br> Dec 9 </td>
